@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>RP AIR TECH | Premier AC Service, Repair, Sales & AMC Ahmedabad</title>
+    <meta name="title" content="RP AIR TECH | Premier AC Service, Repair, Sales & AMC Ahmedabad">
+    <meta name="description" content="RP AIR TECH offers expert air conditioning installation, repair, jet cleaning, sales, and yearly AMC services across all areas in Ahmedabad. Led by Pundhera Rajan & Rahul.">
+    <meta name="keywords" content="RP AIR TECH, AC repair Ahmedabad, AC installation Ahmedabad, AC jet servicing, split AC repair, AC sales Ahmedabad, AC AMC contract, Behrampura AC technician">
+    <meta name="author" content="RP AIR TECH">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / WhatsApp / Facebook Sharing Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rpairtech.github.io/">
+    <meta property="og:title" content="RP AIR TECH | Fast Doorstep AC Repair & Service in Ahmedabad">
+    <meta property="og:description" content="15+ Years Experience. Professional AC repair, deep jet servicing, fitting, discounted AC sales, and AMC contracts across Ahmedabad. Call +91 9722802363.">
+    <meta property="og:image" content="https://rpairtech.github.io/logo.png">
+
+    <!-- Twitter Card Tags -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="RP AIR TECH | Premier AC Service & Sales Ahmedabad">
+    <meta property="twitter:description" content="Fast doorstep AC service, installation, and repairs in Ahmedabad. Contact us for instant booking.">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-navy: #0B2545;
+            --vibrant-blue: #0066FF;
+            --accent-cyan: #00D2FF;
+            --soft-ice: #F4F8FC;
+            --pure-white: #FFFFFF;
+            
+            --text-dark: #1E293B;
+            --text-muted: #64748B;
+            --whatsapp-green: #25D366;
+            --amber-gold: #F59E0B;
+            
+            --shadow-subtle: 0 10px 30px rgba(11, 37, 69, 0.06);
+            --shadow-hover: 0 20px 40px rgba(11, 37, 69, 0.12);
+            --glass-bg: rgba(255, 255, 255, 0.96);
+            --radius-md: 12px;
+            --radius-lg: 20px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        body { color: var(--text-dark); background-color: var(--pure-white); line-height: 1.6; overflow-x: hidden; }
+        h1, h2, h3, h4 { font-family: 'Outfit', sans-serif; }
+        a { text-decoration: none; color: inherit; transition: all 0.3s ease; }
+
+        .brand-top-bar { height: 6px; background: linear-gradient(90deg, var(--vibrant-blue), var(--accent-cyan), var(--primary-navy)); }
+        .container { max-width: 1240px; margin: 0 auto; padding: 0 1.5rem; }
+
+        /* --- Top Bar --- */
+        .top-info-bar { background-color: var(--primary-navy); color: var(--pure-white); padding: 0.6rem 0; font-size: 0.85rem; }
+        .top-info-bar .container { display: flex; justify-content: space-between; align-items: center; }
+        .top-left-info { display: flex; gap: 1.8rem; }
+        .top-item { display: flex; align-items: center; gap: 8px; font-weight: 500; }
+        .top-item i { color: var(--accent-cyan); }
+        .emergency-link { color: var(--accent-cyan); font-weight: 600; }
+        .emergency-link:hover { text-decoration: underline; }
+
+        /* --- Header & Exact Card Logo --- */
+        header { position: sticky; top: 0; background: var(--glass-bg); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: var(--shadow-subtle); z-index: 1000; padding: 0.6rem 0; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; }
+        
+        .card-exact-logo { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+        .logo-svg { width: 75px; height: auto; filter: drop-shadow(0 2px 6px rgba(11, 37, 69, 0.15)); }
+        
+        /* Dynamic Animations for Logo */
+        .logo-snowflake { transform-origin: 50px 12px; animation: spinSnow 10s linear infinite; }
+        @keyframes spinSnow { 100% { transform: rotate(360deg); } }
+        
+        .card-exact-logo:hover .logo-wave { animation: flowWave 1.2s ease-in-out infinite alternate; }
+        @keyframes flowWave { 0% { transform: translateY(0); } 100% { transform: translateY(-2px); } }
+
+        .logo-text-col { display: flex; flex-direction: column; justify-content: center; }
+        .brand-name-main { font-family: 'Outfit', sans-serif; font-size: 1.8rem; font-weight: 900; color: var(--primary-navy); letter-spacing: 0.5px; line-height: 1; }
+        .brand-subtext { font-size: 0.8rem; font-weight: 700; color: var(--vibrant-blue); letter-spacing: 0.5px; margin-top: 4px; }
+
+        .nav-menu { display: flex; gap: 1.8rem; align-items: center; list-style: none; }
+        .nav-link { font-weight: 600; font-size: 0.92rem; color: var(--text-dark); }
+        .nav-link:hover { color: var(--vibrant-blue); }
+        
+        .btn-header { background: linear-gradient(135deg, var(--vibrant-blue), var(--primary-navy)); color: var(--pure-white); padding: 0.65rem 1.4rem; border-radius: 50px; font-weight: 600; font-size: 0.9rem; box-shadow: 0 4px 15px rgba(0, 102, 255, 0.25); }
+        .btn-header:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0, 102, 255, 0.35); }
+
+        /* --- Clean Hero Section --- */
+        .hero-clean { padding: 4.5rem 0 3.5rem; text-align: center; background: radial-gradient(circle at top, rgba(0, 210, 255, 0.08), transparent 60%), linear-gradient(180deg, var(--soft-ice) 0%, var(--pure-white) 100%); }
+        .hero-clean-inner { max-width: 850px; margin: 0 auto; }
+        .hero-badge { display: inline-flex; align-items: center; gap: 8px; background-color: rgba(0, 102, 255, 0.08); color: var(--vibrant-blue); padding: 0.4rem 1.2rem; border-radius: 50px; font-weight: 600; font-size: 0.88rem; margin-bottom: 1.2rem; border: 1px solid rgba(0, 102, 255, 0.15); }
+        .hero-clean h1 { font-size: 3.2rem; font-weight: 800; color: var(--primary-navy); margin-bottom: 1.2rem; line-height: 1.15; }
+        .hero-clean h1 span { color: var(--vibrant-blue); }
+        .hero-clean p { font-size: 1.15rem; color: var(--text-muted); margin-bottom: 2rem; }
+        
+        .hero-cta-btns { display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; }
+        .btn-cta { display: inline-flex; align-items: center; gap: 10px; padding: 0.9rem 1.8rem; border-radius: 50px; font-weight: 700; font-size: 0.98rem; cursor: pointer; transition: all 0.3s ease; }
+        .btn-primary { background: linear-gradient(135deg, var(--vibrant-blue), var(--primary-navy)); color: var(--pure-white); box-shadow: 0 8px 25px rgba(0, 102, 255, 0.3); }
+        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0, 102, 255, 0.4); }
+        .btn-wa { background-color: var(--whatsapp-green); color: var(--pure-white); box-shadow: 0 8px 25px rgba(37, 211, 102, 0.25); }
+        .btn-wa:hover { transform: translateY(-3px); opacity: 0.95; }
+
+        /* --- Trust Stats Bar --- */
+        .trust-stats-bar { background: var(--primary-navy); color: var(--pure-white); padding: 1.8rem 0; border-top: 4px solid var(--accent-cyan); }
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; text-align: center; }
+        .stat-item h3 { font-size: 1.8rem; font-weight: 800; color: var(--accent-cyan); margin-bottom: 0.2rem; }
+        .stat-item p { font-size: 0.88rem; color: rgba(255, 255, 255, 0.85); font-weight: 500; }
+
+        /* --- Section Headers --- */
+        .section-header { text-align: center; margin-bottom: 3.5rem; }
+        .section-header h2 { font-size: 2.4rem; font-weight: 800; color: var(--primary-navy); }
+        .section-header p { color: var(--text-muted); font-size: 1rem; margin-top: 0.5rem; }
+
+        /* --- Services --- */
+        .services-section { padding: 5rem 0; background-color: var(--soft-ice); }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        
+        .service-card { background: var(--pure-white); border-radius: var(--radius-lg); padding: 2.2rem 1.8rem; box-shadow: var(--shadow-subtle); transition: all 0.3s ease; border: 1px solid rgba(0,0,0,0.04); display: flex; flex-direction: column; position: relative; overflow: hidden; }
+        .service-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-hover); border-color: rgba(0, 102, 255, 0.2); }
+        .service-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, var(--vibrant-blue), var(--accent-cyan)); }
+        
+        .price-tag-badge { position: absolute; top: 18px; right: 18px; background: rgba(0, 102, 255, 0.1); color: var(--vibrant-blue); font-weight: 800; font-size: 0.82rem; padding: 0.3rem 0.8rem; border-radius: 50px; border: 1px solid rgba(0, 102, 255, 0.2); }
+        .price-tag-badge.highlight-tag { background: var(--amber-gold); color: var(--primary-navy); border: none; }
+
+        .service-emoji { font-size: 2.5rem; margin-bottom: 1rem; }
+        .service-card h3 { font-size: 1.35rem; color: var(--primary-navy); margin-bottom: 0.6rem; padding-right: 2.5rem; }
+        .service-card p { color: var(--text-muted); font-size: 0.92rem; margin-bottom: 1.2rem; flex-grow: 1; }
+        .service-highlights { list-style: none; margin-bottom: 1.5rem; font-size: 0.88rem; color: var(--text-dark); }
+        .service-highlights li { display: flex; align-items: center; gap: 8px; margin-bottom: 0.4rem; font-weight: 500; }
+        .service-highlights li i { color: var(--vibrant-blue); font-size: 0.8rem; }
+
+        .service-card.highlight-card { background: linear-gradient(135deg, #0B2545 0%, #133863 100%); color: var(--pure-white); }
+        .service-card.highlight-card h3 { color: var(--pure-white); }
+        .service-card.highlight-card p { color: rgba(255, 255, 255, 0.85); }
+        .service-card.highlight-card .service-highlights { color: var(--pure-white); }
+        .service-card.highlight-card .service-highlights li i { color: var(--accent-cyan); }
+
+        /* --- Types of AC Section --- */
+        .ac-types-banner { padding: 4rem 0; background: var(--pure-white); border-bottom: 1px solid rgba(0,0,0,0.05); }
+        .types-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; text-align: center; }
+        .type-item { background: var(--soft-ice); padding: 1.8rem 1.2rem; border-radius: var(--radius-md); border: 1px solid rgba(0, 102, 255, 0.08); transition: 0.3s; }
+        .type-item:hover { background: var(--pure-white); box-shadow: var(--shadow-subtle); transform: translateY(-4px); }
+        .type-icon { font-size: 2.2rem; color: var(--vibrant-blue); margin-bottom: 0.8rem; }
+        .type-item h4 { font-size: 1.1rem; color: var(--primary-navy); }
+
+        /* --- Banner Section --- */
+        .discount-banner { padding: 4rem 0; background: var(--pure-white); }
+        .banner-box { background: linear-gradient(135deg, var(--vibrant-blue) 0%, var(--primary-navy) 100%); border-radius: var(--radius-lg); padding: 3.5rem 2.5rem; color: var(--pure-white); display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; align-items: center; box-shadow: var(--shadow-hover); }
+        .banner-box h2 { font-size: 2.2rem; margin-bottom: 1rem; color: var(--pure-white); }
+        .banner-box p { font-size: 1.05rem; opacity: 0.92; margin-bottom: 1.5rem; }
+        .banner-tags { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+        .banner-tag { background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(5px); padding: 0.4rem 1rem; border-radius: 50px; font-size: 0.85rem; font-weight: 600; border: 1px solid rgba(255, 255, 255, 0.2); }
+
+        /* --- About Section --- */
+        .about-section { padding: 5rem 0; background-color: var(--soft-ice); }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .about-badge { display: inline-block; background-color: rgba(0, 102, 255, 0.1); color: var(--vibrant-blue); font-weight: 700; padding: 0.3rem 0.9rem; border-radius: 50px; font-size: 0.82rem; margin-bottom: 1rem; }
+        .tech-names { font-size: 1.35rem; font-weight: 800; color: var(--primary-navy); margin: 0.8rem 0; }
+        .exp-badge { display: inline-flex; align-items: center; gap: 10px; background: var(--amber-gold); color: var(--primary-navy); font-weight: 800; padding: 0.5rem 1.2rem; border-radius: 10px; margin-bottom: 1rem; font-size: 0.95rem; }
+
+        /* --- Contact Section --- */
+        .contact-section { padding: 5rem 0; }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; }
+        .contact-info-box { display: flex; flex-direction: column; gap: 1.8rem; }
+        .info-card { display: flex; gap: 1.2rem; align-items: flex-start; }
+        .info-icon { width: 52px; height: 52px; background: var(--soft-ice); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; color: var(--vibrant-blue); flex-shrink: 0; border: 1px solid rgba(0, 102, 255, 0.1); }
+        .info-details h4 { font-size: 1.05rem; color: var(--primary-navy); margin-bottom: 0.2rem; }
+        .info-details p, .info-details a { color: var(--text-muted); font-size: 0.95rem; }
+
+        .form-card { background: var(--soft-ice); padding: 2.5rem; border-radius: var(--radius-lg); border: 1px solid rgba(0,0,0,0.05); }
+        .form-group { margin-bottom: 1.2rem; }
+        .form-control { width: 100%; padding: 0.9rem 1.1rem; border-radius: 10px; border: 1.5px solid rgba(0,0,0,0.08); font-size: 0.95rem; outline: none; transition: 0.3s; background: var(--pure-white); }
+        .form-control:focus { border-color: var(--vibrant-blue); box-shadow: 0 0 0 4px rgba(0, 102, 255, 0.1); }
+
+        /* --- FAQ Accordion --- */
+        .faq-section { padding: 5rem 0; background: var(--soft-ice); }
+        .faq-container { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem; }
+        .faq-item { background: var(--pure-white); border-radius: var(--radius-md); overflow: hidden; border: 1px solid rgba(0,0,0,0.05); cursor: pointer; }
+        .faq-question { padding: 1.2rem 1.5rem; font-weight: 600; color: var(--primary-navy); display: flex; justify-content: space-between; align-items: center; }
+        .faq-answer { padding: 0 1.5rem; max-height: 0; overflow: hidden; transition: all 0.3s ease; color: var(--text-muted); font-size: 0.92rem; }
+        .faq-item.active .faq-answer { padding: 0.5rem 1.5rem 1.2rem; max-height: 200px; }
+        .faq-item.active .faq-icon { transform: rotate(180deg); color: var(--vibrant-blue); }
+
+        /* --- Floating Sticky Buttons --- */
+        .floating-cta-wrap { position: fixed; bottom: 25px; right: 25px; display: flex; flex-direction: column; gap: 12px; z-index: 999; }
+        .float-btn { width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--pure-white); font-size: 1.5rem; box-shadow: 0 8px 20px rgba(0,0,0,0.2); transition: 0.3s ease; }
+        .float-btn:hover { transform: scale(1.1); }
+        .float-phone { background-color: var(--vibrant-blue); }
+        .float-wa { background-color: var(--whatsapp-green); }
+
+        footer { background-color: var(--primary-navy); color: rgba(255,255,255,0.7); padding: 2.5rem 0; text-align: center; font-size: 0.9rem; }
+        footer span { color: var(--pure-white); font-weight: 600; }
+
+        @media (max-width: 992px) {
+            .nav-menu { display: none; }
+            .hero-clean h1 { font-size: 2.3rem; }
+            .banner-box, .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 2rem; text-align: center; }
+            .info-card { text-align: left; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="brand-top-bar"></div>
+
+    <!-- 1. Top Contact Info Bar -->
+    <div class="top-info-bar">
+        <div class="container">
+            <div class="top-left-info">
+                <div class="top-item"><i class="fa-solid fa-clock"></i> Mon - Sat: 8:00 AM – 9:00 PM</div>
+                <div class="top-item"><i class="fa-solid fa-location-dot"></i> Servicing All Ahmedabad Areas & Nearby Locations</div>
+            </div>
+            <div class="top-right-info">
+                <a href="tel:9722802363" class="emergency-link"><i class="fa-solid fa-phone"></i> Call Direct: +91 9722802363</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Sticky Header with EXACT Visiting Card Vector Logo -->
+    <header>
+        <div class="container navbar">
+            <a href="#" class="card-exact-logo" title="RP AIR TECH - Complete AC Solutions">
+                <!-- FULL VIEWBOX VECTOR LOGO -->
+                <svg class="logo-svg" viewBox="0 0 100 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Snowflake Top -->
+                    <g class="logo-snowflake" stroke="#0B2545" stroke-width="2.5" stroke-linecap="round">
+                        <line x1="50" y1="2" x2="50" y2="22" />
+                        <line x1="40" y1="12" x2="60" y2="12" />
+                        <line x1="43" y1="5" x2="57" y2="19" />
+                        <line x1="43" y1="19" x2="57" y2="5" />
+                        <circle cx="50" cy="12" r="1.5" fill="#0B2545"/>
+                    </g>
+
+                    <!-- Split AC Unit Box -->
+                    <rect x="15" y="26" width="70" height="26" rx="5" stroke="#0B2545" stroke-width="3" fill="none"/>
+                    <line x1="19" y1="45" x2="81" y2="45" stroke="#0B2545" stroke-width="2"/>
+                    <rect x="72" y="47" width="6" height="3" rx="1" fill="#0B2545"/>
+
+                    <!-- Airflow Squiggles (SSS) -->
+                    <path d="M38 56 Q 40 59, 38 62 T 38 67" stroke="#0B2545" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                    <path d="M50 56 Q 52 59, 50 62 T 50 67" stroke="#0B2545" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                    <path d="M62 56 Q 64 59, 62 62 T 62 67" stroke="#0B2545" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+                    <!-- Bold RP Text -->
+                    <text x="2" y="112" font-family="'Outfit', 'Arial Black', sans-serif" font-weight="900" font-size="46" fill="#0B2545" letter-spacing="-1">RP</text>
+                    
+                    <!-- Dynamic Wave Curve -->
+                    <path class="logo-wave" d="M 0 94 C 30 84, 60 104, 100 91 C 70 102, 30 90, 0 94 Z" fill="#0066FF"/>
+                </svg>
+                
+                <div class="logo-text-col">
+                    <div class="brand-name-main">RP AIR TECH</div>
+                    <div class="brand-subtext">Complete AC Solutions</div>
+                </div>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#ac-types" class="nav-link">AC Types</a></li>
+                <li><a href="#sales" class="nav-link">AC Sales</a></li>
+                <li><a href="#amc" class="nav-link">Yearly AMC</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <a href="tel:9722802363" class="btn-header"><i class="fa-solid fa-phone"></i> Call 9722802363</a>
+        </div>
+    </header>
+
+    <!-- 3. Clean Hero Section -->
+    <section class="hero-clean" id="home">
+        <div class="container hero-clean-inner">
+            <div class="hero-badge">⭐ 15+ Years Experienced AC Specialists</div>
+            <h1>Fast & Reliable <span>AC Repair, Fitting, Sales & AMC</span></h1>
+            <p>Led by Pundhera Rajan and Rahul along with our expert technician team. Guaranteed fast doorstep AC service across all of Ahmedabad.</p>
+            
+            <div class="hero-cta-btns">
+                <a href="tel:9722802363" class="btn-cta btn-primary"><i class="fa-solid fa-phone"></i> Call +91 9722802363</a>
+                <a href="https://wa.me/919722802363?text=Hi%20RP%20AIR%20TECH,%20I%20want%20to%20book%20an%20AC%20service." target="_blank" class="btn-cta btn-wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp Booking</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Trust Stats Bar -->
+    <section class="trust-stats-bar">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>5,000+</h3>
+                    <p>ACs Serviced & Installed</p>
+                </div>
+                <div class="stat-item">
+                    <h3>30 Mins</h3>
+                    <p>Rapid Doorstep Arrival</p>
+                </div>
+                <div class="stat-item">
+                    <h3>4.9 / 5 ⭐</h3>
+                    <p>Customer Rating</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Genuine Spare Parts</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Services Grid with Rates -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Specialized AC Services 🛠️</h2>
+                <p>Complete cooling solutions with transparent starting rates across Ahmedabad.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- 1. Deep Jet AC Servicing -->
+                <div class="service-card">
+                    <span class="price-tag-badge">Starts @ ₹499</span>
+                    <div class="service-emoji">🧼</div>
+                    <h3>1. Deep Jet AC Servicing</h3>
+                    <p>High-pressure foam jet wash, filter flush, cooling coil deep cleaning, and airflow performance optimization.</p>
+                    <ul class="service-highlights">
+                        <li><i class="fa-solid fa-circle-check"></i> Indoor & Outdoor Coil Jet Wash</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Drain Pipe Cleaning & Anti-Clog</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Gas Pressure Checkup Included</li>
+                    </ul>
+                    <a href="tel:9722802363" class="btn-cta btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.88rem;"><i class="fa-solid fa-phone"></i> Book Service</a>
+                </div>
+
+                <!-- 2. Fitting & Uninstallation -->
+                <div class="service-card">
+                    <span class="price-tag-badge">Starts @ ₹1,199</span>
+                    <div class="service-emoji">🔧</div>
+                    <h3>2. AC Fitting & Uninstallation</h3>
+                    <p>Precision wall mounting, levelling, copper piping setup, vacuuming, and pressure testing for all AC models.</p>
+                    <ul class="service-highlights">
+                        <li><i class="fa-solid fa-circle-check"></i> Split & Window AC Fitting</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Clean Drill & Safe Wall Mounting</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Safe AC Relocation / Shifting</li>
+                    </ul>
+                    <a href="https://wa.me/919722802363?text=I%20want%20to%20book%20an%20AC%20Installation." target="_blank" class="btn-cta btn-wa" style="padding: 0.6rem 1.2rem; font-size: 0.88rem;"><i class="fa-brands fa-whatsapp"></i> Book Fitting</a>
+                </div>
+
+                <!-- 3. Repairing & Gas Refill -->
+                <div class="service-card">
+                    <span class="price-tag-badge">Best Rate Guarantee</span>
+                    <div class="service-emoji">⚡</div>
+                    <h3>3. AC Repairing & Gas Refill</h3>
+                    <p>Fast diagnostic fixes for cooling issues, PCB circuit repairing, compressor fixes, and leak repairs with gas top-up.</p>
+                    <ul class="service-highlights">
+                        <li><i class="fa-solid fa-circle-check"></i> Genuine R32 / R410 / R22 Gas Refill</li>
+                        <li><i class="fa-solid fa-circle-check"></i> PCB Board Diagnostic Fixes</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Compressor & Fan Motor Repair</li>
+                    </ul>
+                    <a href="tel:9722802363" class="btn-cta btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.88rem;"><i class="fa-solid fa-phone"></i> Request Repair</a>
+                </div>
+
+                <!-- 4. Old AC Buyback & Scrap -->
+                <div class="service-card highlight-card">
+                    <span class="price-tag-badge highlight-tag">Instant Cash</span>
+                    <div class="service-emoji">♻️</div>
+                    <h3>4. Old AC Buyback & Scrap Parts</h3>
+                    <p>Have old, broken, or non-working ACs? We purchase used AC units, scrap compressors, copper wires, and spare parts at the best cash rates.</p>
+                    <ul class="service-highlights">
+                        <li><i class="fa-solid fa-circle-check"></i> Instant Cash Payment</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Free Doorstep Pickup</li>
+                        <li><i class="fa-solid fa-circle-check"></i> All Scrap Parts & Units Accepted</li>
+                    </ul>
+                    <a href="https://wa.me/919722802363?text=Hi,%20I%20have%20an%20old/scrap%20AC%20unit%20for%20sale." target="_blank" class="btn-cta btn-wa" style="padding: 0.6rem 1.2rem; font-size: 0.88rem;"><i class="fa-brands fa-whatsapp"></i> Sell Scrap AC</a>
+                </div>
+
+                <!-- 5. All Types of AC Sales -->
+                <div class="service-card" id="sales">
+                    <span class="price-tag-badge">Discounted Rates</span>
+                    <div class="service-emoji">🏷️</div>
+                    <h3>5. All Types AC Sales (Discounted)</h3>
+                    <p>We sell brand-new and certified refurbished Split, Window, Cassette, and Commercial AC units at special discounted market rates.</p>
+                    <ul class="service-highlights">
+                        <li><i class="fa-solid fa-circle-check"></i> All Leading Brands Available</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Direct Discounted Rates</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Free Expert Buying Advice</li>
+                    </ul>
+                    <a href="https://wa.me/919722802363?text=Hi,%20I%20am%20interested%20in%20buying%20an%20AC." target="_blank" class="btn-cta btn-wa" style="padding: 0.6rem 1.2rem; font-size: 0.88rem;"><i class="fa-brands fa-whatsapp"></i> Inquire Price</a>
+                </div>
+
+                <!-- 6. Yearly Service & Agreement (AMC) -->
+                <div class="service-card highlight-card" id="amc">
+                    <span class="price-tag-badge highlight-tag">Custom Contract</span>
+                    <div class="service-emoji">🏢</div>
+                    <h3>6. Yearly Service & Agreement (AMC)</h3>
+                    <p>Discounted annual maintenance packages and official service contracts tailored for offices, schools, colleges, and commercial spaces.</p>
+                    <ul class="service-highlights">
+                        <li><i class="fa-solid fa-circle-check"></i> Discounted Annual Packages</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Priority Emergency Service Calls</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Official Corporate Agreements</li>
+                    </ul>
+                    <a href="https://wa.me/919722802363?text=Hi,%20I%20want%20a%20quote%20for%20Yearly%20Service%20AMC%20Agreement." target="_blank" class="btn-cta btn-wa" style="padding: 0.6rem 1.2rem; font-size: 0.88rem;"><i class="fa-brands fa-whatsapp"></i> Get AMC Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. We Service All Types of ACs -->
+    <section class="ac-types-banner" id="ac-types">
+        <div class="container">
+            <div class="section-header">
+                <h2>We Service All Types of ACs 🏢🏠</h2>
+                <p>No matter the brand, capacity, or model, our expert team handles it all.</p>
+            </div>
+            <div class="types-grid">
+                <div class="type-item">
+                    <div class="type-icon"><i class="fa-solid fa-square"></i></div>
+                    <h4>Split AC</h4>
+                    <p style="font-size: 0.85rem; color: var(--text-muted);">Inverter & Non-Inverter</p>
+                </div>
+                <div class="type-item">
+                    <div class="type-icon"><i class="fa-solid fa-window-maximize"></i></div>
+                    <h4>Window AC</h4>
+                    <p style="font-size: 0.85rem; color: var(--text-muted);">All Tonnage Units</p>
+                </div>
+                <div class="type-item">
+                    <div class="type-icon"><i class="fa-solid fa-grip"></i></div>
+                    <h4>Cassette AC</h4>
+                    <p style="font-size: 0.85rem; color: var(--text-muted);">Commercial Offices & Retail</p>
+                </div>
+                <div class="type-item">
+                    <div class="type-icon"><i class="fa-solid fa-building"></i></div>
+                    <h4>Tower / Ductable AC</h4>
+                    <p style="font-size: 0.85rem; color: var(--text-muted);">Large Halls & Industrial Units</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. AMC Banner -->
+    <section class="discount-banner">
+        <div class="container">
+            <div class="banner-box">
+                <div>
+                    <h2>Save Big with Our Yearly Service Contracts (AMC) 💼</h2>
+                    <p>Special discounted rates on annual AC service packages for schools, offices, retail showrooms, institutes, and residential societies across Ahmedabad.</p>
+                    <div class="banner-tags">
+                        <span class="banner-tag">🎓 Schools & Colleges</span>
+                        <span class="banner-tag">🏢 Corporate Offices</span>
+                        <span class="banner-tag">🏭 Factories & Retail</span>
+                        <span class="banner-tag">🏡 Home Societies</span>
+                    </div>
+                </div>
+                <div style="text-align: center;">
+                    <a href="https://wa.me/919722802363?text=Hi%20RP%20AIR%20TECH,%20I%20want%20to%20discuss%20a%20yearly%20service%20agreement." target="_blank" class="btn-cta btn-wa" style="font-size: 1.05rem;"><i class="fa-brands fa-whatsapp"></i> Contact For AMC</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. About Us Section -->
+    <section class="about-section" id="about">
+        <div class="container about-grid">
+            <div>
+                <span class="about-badge">TRUSTED AC EXPERTS</span>
+                <h2>15+ Years of Proven Excellence in AC Solutions</h2>
+                <div class="exp-badge">⭐ 15+ Years Experience</div>
+                <div class="tech-names">👨‍🔧 Led by Pundhera Rajan & Rahul</div>
+                <p style="color: var(--text-muted);">Alongside our trained expert team of AC technicians, we deliver trusted service, repair, installation, sales, and maintenance across all areas of Ahmedabad and nearby regions.</p>
+            </div>
+            <div style="background: var(--pure-white); padding: 2.5rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-subtle); border-left: 5px solid var(--vibrant-blue);">
+                <h3 style="color: var(--primary-navy); margin-bottom: 1rem;">Why Customers Choose RP AIR TECH:</h3>
+                <ul style="list-style: none; color: var(--text-dark); line-height: 2.1;">
+                    <li><i class="fa-solid fa-check-circle" style="color: var(--vibrant-blue);"></i> 15+ Years Hands-on Industry Experience</li>
+                    <li><i class="fa-solid fa-check-circle" style="color: var(--vibrant-blue);"></i> Full Team of Skilled AC Technicians</li>
+                    <li><i class="fa-solid fa-check-circle" style="color: var(--vibrant-blue);"></i> Servicing All Ahmedabad & Surrounding Areas</li>
+                    <li><i class="fa-solid fa-check-circle" style="color: var(--vibrant-blue);"></i> Discounted AC Sales & Yearly AMC Contracts</li>
+                    <li><i class="fa-solid fa-check-circle" style="color: var(--vibrant-blue);"></i> 100% Genuine Spare Parts & Transparent Rates</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Our Expert Team 📍</h2>
+                <p>Fast doorstep service provided across all of Ahmedabad and surrounding regions.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-box">
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="info-details">
+                            <h4>Address & Coverage</h4>
+                            <p>19/450 PARIKSHIT LAL NAGAR, BEHRAMPURA, AHMEDABAD - 380022<br><b>Servicing All Areas in Ahmedabad</b></p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="info-details">
+                            <h4>Phone Numbers</h4>
+                            <p><a href="tel:9722802363">Mobile 1: +91 9722802363</a><br><a href="tel:9106931101">Mobile 2: +91 9106931101</a></p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="info-details">
+                            <h4>Email Address</h4>
+                            <p><a href="mailto:rpairtech19@gmail.com">rpairtech19@gmail.com</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-card">
+                    <h3 style="color: var(--primary-navy); margin-bottom: 0.5rem;">Quick Booking / Inquiry</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">Fill out this form to connect directly with our experts on WhatsApp.</p>
+                    <form onsubmit="sendWhatsAppMsg(event)">
+                        <div class="form-group">
+                            <input type="text" id="custName" placeholder="Your Name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="custPhone" placeholder="Mobile Number" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="serviceType" class="form-control" required>
+                                <option value="1. Deep Jet AC Servicing (₹499)">1. Deep Jet AC Servicing (Starts @ ₹499)</option>
+                                <option value="2. AC Fitting / Uninstallation (₹1199)">2. AC Fitting & Uninstallation (Starts @ ₹1,199)</option>
+                                <option value="3. AC Repairing & Gas Refill">3. AC Repairing & Gas Refill</option>
+                                <option value="4. Sell Old Scrap AC">4. Old AC Buyback & Scrap Parts</option>
+                                <option value="5. Buy New/Refurbished AC">5. All Types AC Sales (Discounted)</option>
+                                <option value="6. Yearly AMC / Agreement">6. Yearly Service & Agreement (AMC)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-cta btn-primary" style="width: 100%; justify-content: center;"><i class="fa-brands fa-whatsapp"></i> Send Booking Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions ❓</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question"><span>Do you offer yearly service contracts (AMC) for offices and schools?</span> <i class="fa-solid fa-chevron-down faq-icon"></i></div>
+                    <div class="faq-answer">Yes! We provide discounted Annual Maintenance Contracts (AMC) and formal service agreements tailored for corporate offices, schools, colleges, factories, and commercial buildings.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question"><span>Which areas do you provide AC service in?</span> <i class="fa-solid fa-chevron-down faq-icon"></i></div>
+                    <div class="faq-answer">Our expert team provides fast doorstep AC service, installation, sales, and repairs across all of Ahmedabad and its surrounding nearby locations.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question"><span>Do you sell AC units at discounted prices?</span> <i class="fa-solid fa-chevron-down faq-icon"></i></div>
+                    <div class="faq-answer">Yes, we sell all types of Split, Window, Cassette, and Commercial ACs at special discounted rates. Contact us for direct price quotes.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Floating Action Buttons -->
+    <div class="floating-cta-wrap">
+        <a href="tel:9722802363" class="float-btn float-phone" title="Call Now"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/919722802363?text=Hi%20RP%20AIR%20TECH,%20I%20need%20assistance%20with%20my%20AC." target="_blank" class="float-btn float-wa" title="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 <span>RP AIR TECH - Complete AC Solutions</span>. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function sendWhatsAppMsg(e) {
+            e.preventDefault();
+            const name = document.getElementById('custName').value;
+            const phone = document.getElementById('custPhone').value;
+            const service = document.getElementById('serviceType').value;
+            
+            const message = `*New Inquiry / Booking Request*%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Mobile:* ${encodeURIComponent(phone)}%0A*Request Type:* ${encodeURIComponent(service)}`;
+            window.open(`https://wa.me/919722802363?text=${message}`, '_blank');
+        }
+
+        const faqs = document.querySelectorAll('.faq-item');
+        faqs.forEach(item => {
+            item.addEventListener('click', () => {
+                faqs.forEach(f => { if(f !== item) f.classList.remove('active'); });
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
